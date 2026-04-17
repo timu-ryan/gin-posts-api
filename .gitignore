@@ -1,0 +1,28 @@
+.env
+
+# env
+.env
+
+# binaries
+go-crud
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# build dirs
+bin/
+dist/
+build/
+
+# logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
